@@ -1,4 +1,4 @@
-## GMSNet: GMSNet: lightweight and accurate matching via hierarchical feature optimization
+## GMSNet: lightweight and accurate matching via hierarchical feature optimization
 ## GMSNet implementation：
   
   Pytorch implementation of GMSNet
